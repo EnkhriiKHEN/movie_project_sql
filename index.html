@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" type="text/css" href="style/style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Movie v1.0</title>
+</head>
+<body>
+    <div class="container">
+    	<header>
+    		<div class="logo">
+    			<a href="index.html"><img src="assets/logo.png"></a>
+    		</div>
+    		<div class="category">
+    			<div class="cat-list">
+    				<a href=""><p class="cat-list-p">IMDB өндөр</p></a>
+    			</div>
+    			<div class="cat-list">
+    				<a href=""><p class="cat-list-p">Хэрэглэгчийн үнэлгээ өндөр</p></a>
+    			</div>
+    		</div>
+    		<div class="search">
+    			<div class="search-box">
+    				<input type="text" placeholder="Хайх..." id="search-val">
+    				<button onclick="search()"><i class="fa fa-search" aria-hidden="true"></i></button>
+    			</div>
+    		</div>
+    	</header>
+    	<div class="main">
+    		<div class="main-top">
+    			<i class="fa fa-ellipsis-v" aria-hidden="true"></i><p class="main-txt">Сүүлд нэмэгдсэн</p>
+    		</div>
+    		<div class="main-body">
+    			<div class="left">
+	    			<div class="movie-list">
+	    				<a href="">
+			    			<div class="movie-list-img">
+			    				<img src="assets/call-of-the-wind.png">
+			    				<div class="img-imdb">
+			    					<p class="imdb-txt"><i class="fa fa-star" aria-hidden="true"></i> 8.5</p>
+			    				</div>
+			    				<div class="img-trans">
+			    					<div class="img-trans-left">
+			    						ХЭЛ
+			    					</div>
+			    					<div class="img-trans-right"></div>
+			    				</div>
+			    			</div>
+			    			<div class="movie-list-txt">
+			    				<p class="movie-title">Money Heist</p>
+			    				<p class="movie-date">May 02, 2017</p>
+			    			</div>
+		    			</a>
+		    		</div>
+
+		    		<div class="movie-list">
+	    				<a href="">
+			    			<div class="movie-list-img">
+			    				<img src="assets/dangerous.png">
+			    				<div class="img-imdb">
+			    					<p class="imdb-txt"><i class="fa fa-star" aria-hidden="true"></i> 8.9</p>
+			    				</div>
+			    				<div class="img-trans">
+			    					<div class="img-trans-left">
+			    						ХАД
+			    					</div>
+			    					<div class="img-trans-right"></div>
+			    				</div>
+			    			</div>
+			    			<div class="movie-list-txt">
+			    				<p class="movie-title">Dangerous Lies</p>
+			    				<p class="movie-date">Apr 30, 2020</p>
+			    			</div>
+		    			</a>
+		    		</div>
+
+		    		<div class="movie-list">
+	    				<a href="">
+			    			<div class="movie-list-img">
+			    				<img src="assets/extraction.png">
+			    				<div class="img-imdb">
+			    					<p class="imdb-txt"><i class="fa fa-star" aria-hidden="true"></i> 8.6</p>
+			    				</div>
+			    				<div class="img-trans">
+			    					<div class="img-trans-left">
+			    						ХАД
+			    					</div>
+			    					<div class="img-trans-right"></div>
+			    				</div>
+			    			</div>
+			    			<div class="movie-list-txt">
+			    				<p class="movie-title">Extraction</p>
+			    				<p class="movie-date">Apr 24, 2020</p>
+			    			</div>
+		    			</a>
+		    		</div>
+
+		    		<div class="movie-list">
+	    				<a href="">
+			    			<div class="movie-list-img">
+			    				<img src="assets/grudge.png">
+			    				<div class="img-imdb">
+			    					<p class="imdb-txt"><i class="fa fa-star" aria-hidden="true"></i> 6.5</p>
+			    				</div>
+			    				<div class="img-trans">
+			    					<div class="img-trans-left">
+			    						ХЭЛ
+			    					</div>
+			    					<div class="img-trans-right"></div>
+			    				</div>
+			    			</div>
+			    			<div class="movie-list-txt">
+			    				<p class="movie-title">The Grudge</p>
+			    				<p class="movie-date">Jan 02, 2020</p>
+			    			</div>
+		    			</a>
+		    		</div>
+
+		    		<div class="movie-list">
+	    				<a href="">
+			    			<div class="movie-list-img">
+			    				<img src="assets/richard.png">
+			    				<div class="img-imdb">
+			    					<p class="imdb-txt"><i class="fa fa-star" aria-hidden="true"></i> 8.7</p>
+			    				</div>
+			    				<div class="img-trans">
+			    					<div class="img-trans-left">
+			    						ХЭЛ
+			    					</div>
+			    					<div class="img-trans-right"></div>
+			    				</div>
+			    			</div>
+			    			<div class="movie-list-txt">
+			    				<p class="movie-title">Richard Jewell</p>
+			    				<p class="movie-date">Dec 13, 2019</p>
+			    			</div>
+		    			</a>
+		    		</div>
+
+		    		<div class="movie-list">
+	    				<a href="">
+			    			<div class="movie-list-img">
+			    				<img src="assets/sergio.png">
+			    				<div class="img-imdb">
+			    					<p class="imdb-txt"><i class="fa fa-star" aria-hidden="true"></i> 7.0</p>
+			    				</div>
+			    				<div class="img-trans">
+			    					<div class="img-trans-left">
+			    						ХАД
+			    					</div>
+			    					<div class="img-trans-right"></div>
+			    				</div>
+			    			</div>
+			    			<div class="movie-list-txt">
+			    				<p class="movie-title">Sergio</p>
+			    				<p class="movie-date">Jan 28, 2020</p>
+			    			</div>
+		    			</a>
+		    		</div>
+
+		    		<div class="movie-list">
+	    				<a href="">
+			    			<div class="movie-list-img">
+			    				<img src="assets/shutter.jpg">
+			    				<div class="img-imdb">
+			    					<p class="imdb-txt"><i class="fa fa-star" aria-hidden="true"></i> 9.8</p>
+			    				</div>
+			    				<div class="img-trans">
+			    					<div class="img-trans-left">
+			    						ХЭЛ
+			    					</div>
+			    					<div class="img-trans-right"></div>
+			    				</div>
+			    			</div>
+			    			<div class="movie-list-txt">
+			    				<p class="movie-title">Shutter Island</p>
+			    				<p class="movie-date">Feb 14, 2010</p>
+			    			</div>
+		    			</a>
+		    		</div>
+
+		    		<div class="movie-list">
+	    				<a href="">
+			    			<div class="movie-list-img">
+			    				<img src="assets/wayback.png">
+			    				<div class="img-imdb">
+			    					<p class="imdb-txt"><i class="fa fa-star" aria-hidden="true"></i> 9.3</p>
+			    				</div>
+			    				<div class="img-trans">
+			    					<div class="img-trans-left">
+			    						ХЭЛ
+			    					</div>
+			    					<div class="img-trans-right"></div>
+			    				</div>
+			    			</div>
+			    			<div class="movie-list-txt">
+			    				<p class="movie-title">The Way Back</p>
+			    				<p class="movie-date">Mar 05, 2020</p>
+			    			</div>
+		    			</a>
+		    		</div>
+
+		    		<div class="movie-list">
+	    				<a href="">
+			    			<div class="movie-list-img">
+			    				<img src="assets/willoughbys.png">
+			    				<div class="img-imdb">
+			    					<p class="imdb-txt"><i class="fa fa-star" aria-hidden="true"></i> 7.6</p>
+			    				</div>
+			    				<div class="img-trans">
+			    					<div class="img-trans-left">
+			    						ХАД
+			    					</div>
+			    					<div class="img-trans-right"></div>
+			    				</div>
+			    			</div>
+			    			<div class="movie-list-txt">
+			    				<p class="movie-title">The Willoughbys</p>
+			    				<p class="movie-date">Apr 22, 2020</p>
+			    			</div>
+		    			</a>
+		    		</div>
+
+	    		
+	    		</div>
+	    		<div class="right">
+    				<div class="nav">
+			    		<div class="nav-top">
+			    			<p class="nav-title">Ангилал:</p>
+			    			<ul>
+			    				<li class="nav-list"><a href="">Аймшиг<p class="too">0</p></a></li>
+			    				<li class="nav-list"><a href="">Инээдэм<p class="too">5</p></a></li>
+			    				<li class="nav-list"><a href="">Драма<p class="too">4</p></a></li>
+			    				<li class="nav-list"><a href="">Адал явдалт<p class="too">2</p></a></li>
+			    				<li class="nav-list"><a href="">Зөгнөлт<p class="too">4</p></a></li>
+			    				<li class="nav-list"><a href="">Баримтат<p class="too">3</p></a></li>
+			    				<li class="nav-list"><a href="">Хүүхэлдэйн<p class="too">1</p></a></li>
+			    			</ul>
+			    		</div>
+			    		<div class="nav-bot">
+			    			<div class="login">
+				    			<button onclick="login()" class="active" id="user-login"><p class="user-log"><i class="fa fa-user" aria-hidden="true"></i> Хэрэглэгч</p></button>
+				    			<button onclick="admin()" id="admin-login"><p class="admin-log"><i class="fa fa-user-plus" aria-hidden="true"></i> Админ</p></button>
+				    		</div>
+				    		<div class="login-body-1">
+				    			<form method="POST" action="#">
+				    				<p class="login-body-txt">Хэрэглэгчийн нэр</p>
+				    				<i class="fa fa-user" aria-hidden="true"></i><input type="text" name="username" placeholder="Нэвтрэх нэр...">
+				    				<p class="login-body-txt">Нууц үг</p>
+				    				<i class="fa fa-lock" aria-hidden="true"></i><input type="password" name="password" placeholder="Нууц үг...">
+				    				<p class="login-body-btn" onclick="reg()">Шинээр бүртгүүлэх үү?</p>
+				    				<input type="submit" value="Нэвтрэх" id="btn-login">
+				    			</form>
+				    		</div>
+				    		<div class="login-body-2">
+				    			<form method="POST" action="#">
+				    				<p class="login-body-txt">Хэрэглэгчийн нэр</p>
+				    				<i class="fa fa-user" aria-hidden="true"></i><input type="text" name="username" placeholder="Нэвтрэх нэр...">
+				    				<p class="login-body-txt">Нууц үг</p>
+				    				<i class="fa fa-lock" aria-hidden="true"></i><input type="password" name="password" placeholder="Нууц үг...">
+				    				<p class="login-body-txt">Нууц үг баталгаажуулах</p>
+				    				<i class="fa fa-lock" aria-hidden="true"></i><input type="password" name="password" placeholder="Нууц үг давтах...">
+				    				<p class="login-body-btn" onclick="login()">Нэвтэрч орох уу?</p>
+				    				<input type="submit" value="Бүртгүүлэх" id="btn-login">
+				    			</form>
+				    		</div>
+				    		<div class="login-body-3">
+				    			<form method="POST" action="#">
+				    				<p class="login-body-txt">Админы нэр</p>
+				    				<i class="fa fa-user" aria-hidden="true"></i><input type="text" name="username" placeholder="Нэвтрэх нэр...">
+				    				<p class="login-body-txt">Нууц үг</p>
+				    				<i class="fa fa-lock" aria-hidden="true"></i><input type="password" name="password" placeholder="Нууц үг...">
+				    				<input type="submit" value="Нэвтрэх" id="btn-login">
+				    			</form>
+				    		</div>
+			    		</div>
+			    	</div>
+    			</div>
+    		</div>
+    	</div>
+    	<footer>
+    		<div class="license">
+    			<p class="copyright">Зохиогчийн эрх хуулиар хамгаалагдсан | &copy; 2020 он</p>
+    		</div>
+    	</footer>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

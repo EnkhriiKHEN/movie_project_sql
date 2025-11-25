@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Movie v1.0.0 | Админ Панел</title>
+    <!-- Tell the browser to be responsive to screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="plugins/fontawesome-free/css/all.min.css" />
+
+    <!-- Ionicons -->
+    <link
+      rel="stylesheet"
+      href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css"
+    />
+    <!-- overlayScrollbars -->
+    <link rel="stylesheet" href="dist/css/adminlte.min.css" />
+    <!-- Google Font: Source Sans Pro -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="hold-transition sidebar-mini">
+    <!-- Site wrapper -->
+    <div class="wrapper">
+      <!-- Main Sidebar Container -->
+      <aside class="main-sidebar sidebar-dark-primary elevation-4">
+        <!-- Brand Logo -->
+        <a href="admin-index.html" class="brand-link">
+          <img
+            src="dist/img/AdminLTELogo.png"
+            alt="AdminLTE Logo"
+            class="brand-image img-circle elevation-3"
+            style="opacity: 0.8;"
+          />
+          <span class="brand-text font-weight-light">Админ Панел</span>
+        </a>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+          <!-- Sidebar Menu -->
+          <nav class="mt-2">
+            <ul
+              class="nav nav-pills nav-sidebar flex-column"
+              data-widget="treeview"
+              role="menu"
+              data-accordion="false"
+            >
+              <!-- Add icons to the links using the .nav-icon class
+           with font-awesome or any other icon font library -->
+              <li class="nav-item has-treeview menu-open">
+                <a href="admin-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-tachometer-alt"></i>
+                  <p>
+                    Статистик
+                  </p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="admin-movie.html" class="nav-link active">
+                  <i class="nav-icon fas fa-video"></i>
+                  <p>
+                    Кино
+                  </p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="admin-users.html" class="nav-link">
+                  <i class="nav-icon fas fa-user"></i>
+                  <p>
+                    Хэрэглэгчид
+                  </p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="admin-comments.html" class="nav-link">
+                  <i class="nav-icon fas fa-comment"></i>
+                  <p>
+                    Сэтгэгдлүүд
+                  </p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link">
+                  <i class="nav-icon fas fa-sign-out-alt"></i>
+                  <p>
+                    Гарах
+                  </p>
+                </a>
+              </li>
+            </ul>
+          </nav>
+          <!-- /.sidebar-menu -->
+        </div>
+        <!-- /.sidebar -->
+      </aside>
+
+      <!-- Content Wrapper. Contains page content -->
+      <div class="content-wrapper">
+        <!-- Content Header (Page header) -->
+        <section class="content-header">
+          <div class="container-fluid">
+            <div class="row mb-2">
+              <div class="col-sm-6">
+                <h1>Кино</h1>
+              </div>
+            </div>
+          </div>
+          <!-- /.container-fluid -->
+        </section>
+
+        <!-- Main content -->
+        <section class="content">
+          <button
+            type="button"
+            class="btn btn-default"
+            data-toggle="modal"
+            data-target="#modal-lg"
+          >
+            Нэмэх
+          </button>
+          <!-- Default box -->
+          <div class="card card-solid">
+            <div class="card-body pb-0">
+              <div class="row d-flex align-items-stretch">
+                <div
+                  class="col-12 col-sm-6 col-md-4 d-flex align-items-stretch"
+                >
+                  <div class="card bg-light">
+                    <div class="card-header text-muted border-bottom-0">
+                      Адал явдалт
+                    </div>
+                    <div class="card-body pt-0">
+                      <div class="row">
+                        <div class="col-7">
+                          <h2 class="lead"><b>Money Heist</b></h2>
+                          <p class="text-muted text-sm">
+                            <b>Хураангуй: </b> Lorem ipsum dolor sit amet,
+                            consectetur adipiscing elit.
+                          </p>
+                          <ul class="ml-4 mb-0 fa-ul text-muted">
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-clock"></i
+                              ></span>
+                              Хугацаа: 120 минут
+                            </li>
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-closed-captioning"></i
+                              ></span>
+                              Орчуулга: Монгол хэлээр
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="col-5 text-center">
+                          <img
+                            src="dist/img/money-heist.png"
+                            alt="Money Heist"
+                            title="Money Heist"
+                            class="img-rectangle img-fluid rounded"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-footer">
+                      <div class="text-right">
+                        <a href="#" class="btn btn-sm bg-teal">
+                          <i class="fas fa-eye"> </i> Үзэх
+                        </a>
+                        <button
+                          type="button"
+                          class="btn btn-sm bg-primary"
+                          data-toggle="modal"
+                          data-target="#modal-default"
+                        >
+                          <i class="fas fa-pencil-alt"> </i> Өөрчлөх
+                        </button>
+                        <button
+                              type="button"
+                              class="btn btn-sm btn-danger"
+                              data-toggle="modal"
+                              data-target="#modal-default-delete"
+                            >
+                              <i class="fas fa-trash"> </i>
+                              Устгах
+                            </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="col-12 col-sm-6 col-md-4 d-flex align-items-stretch"
+                >
+                  <div class="card bg-light">
+                    <div class="card-header text-muted border-bottom-0">
+                      Аймшиг
+                    </div>
+                    <div class="card-body pt-0">
+                      <div class="row">
+                        <div class="col-7">
+                          <h2 class="lead"><b>Dangerous Lies</b></h2>
+                          <p class="text-muted text-sm">
+                            <b>Хураангуй: </b> Lorem ipsum dolor sit amet,
+                            consectetur adipiscing elit.
+                          </p>
+                          <ul class="ml-4 mb-0 fa-ul text-muted">
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-clock"></i
+                              ></span>
+                              Хугацаа: 100 минут
+                            </li>
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-closed-captioning"></i
+                              ></span>
+                              Орчуулга: Монгол хадмал
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="col-5 text-center">
+                          <img
+                            src="dist/img/dangerous.png"
+                            alt="Dangerous Lies"
+                            title="Dangerous Lies"
+                            class="img-rectangle img-fluid rounded"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-footer">
+                      <div class="text-right">
+                        <a href="#" class="btn btn-sm bg-teal">
+                          <i class="fas fa-eye"> </i> Үзэх
+                        </a>
+                        <a href="#" class="btn btn-sm bg-primary">
+                          <i class="fas fa-pencil-alt"> </i> Өөрчлөх
+                        </a>
+                        <a href="#" class="btn btn-sm btn-danger">
+                          <i class="fas fa-trash"> </i> Устгах
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="col-12 col-sm-6 col-md-4 d-flex align-items-stretch"
+                >
+                  <div class="card bg-light">
+                    <div class="card-header text-muted border-bottom-0">
+                      Адал явдалт
+                    </div>
+                    <div class="card-body pt-0">
+                      <div class="row">
+                        <div class="col-7">
+                          <h2 class="lead"><b>Extraction</b></h2>
+                          <p class="text-muted text-sm">
+                            <b>Хураангуй: </b> Lorem ipsum dolor sit amet,
+                            consectetur adipiscing elit.
+                          </p>
+                          <ul class="ml-4 mb-0 fa-ul text-muted">
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-clock"></i
+                              ></span>
+                              Хугацаа: 120 минут
+                            </li>
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-closed-captioning"></i
+                              ></span>
+                              Орчуулга: Монгол хэлээр
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="col-5 text-center">
+                          <img
+                            src="dist/img/extraction.png"
+                            alt="Extraction"
+                            title="Extraction"
+                            class="img-rectangle img-fluid rounded"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-footer">
+                      <div class="text-right">
+                        <a href="#" class="btn btn-sm bg-teal">
+                          <i class="fas fa-eye"> </i> Үзэх
+                        </a>
+                        <a href="#" class="btn btn-sm bg-primary">
+                          <i class="fas fa-pencil-alt"> </i> Өөрчлөх
+                        </a>
+                        <a href="#" class="btn btn-sm btn-danger">
+                          <i class="fas fa-trash"> </i> Устгах
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="col-12 col-sm-6 col-md-4 d-flex align-items-stretch"
+                >
+                  <div class="card bg-light">
+                    <div class="card-header text-muted border-bottom-0">
+                      Аймшиг
+                    </div>
+                    <div class="card-body pt-0">
+                      <div class="row">
+                        <div class="col-7">
+                          <h2 class="lead"><b>The Grudge</b></h2>
+                          <p class="text-muted text-sm">
+                            <b>Хураангуй: </b> Lorem ipsum dolor sit amet,
+                            consectetur adipiscing elit.
+                          </p>
+                          <ul class="ml-4 mb-0 fa-ul text-muted">
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-clock"></i
+                              ></span>
+                              Хугацаа: 90 минут
+                            </li>
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-closed-captioning"></i
+                              ></span>
+                              Орчуулга: Монгол хэлээр
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="col-5 text-center">
+                          <img
+                            src="dist/img/grudge.png"
+                            alt="The Grudge"
+                            title="The Grudge"
+                            class="img-rectangle img-fluid rounded"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-footer">
+                      <div class="text-right">
+                        <a href="#" class="btn btn-sm bg-teal">
+                          <i class="fas fa-eye"> </i> Үзэх
+                        </a>
+                        <a href="#" class="btn btn-sm bg-primary">
+                          <i class="fas fa-pencil-alt"> </i> Өөрчлөх
+                        </a>
+                        <a href="#" class="btn btn-sm btn-danger">
+                          <i class="fas fa-trash"> </i> Устгах
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="col-12 col-sm-6 col-md-4 d-flex align-items-stretch"
+                >
+                  <div class="card bg-light">
+                    <div class="card-header text-muted border-bottom-0">
+                      Баримтат
+                    </div>
+                    <div class="card-body pt-0">
+                      <div class="row">
+                        <div class="col-7">
+                          <h2 class="lead"><b>Richard Jewell</b></h2>
+                          <p class="text-muted text-sm">
+                            <b>Хураангуй: </b> Lorem ipsum dolor sit amet,
+                            consectetur adipiscing elit.
+                          </p>
+                          <ul class="ml-4 mb-0 fa-ul text-muted">
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-clock"></i
+                              ></span>
+                              Хугацаа: 100 минут
+                            </li>
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-closed-captioning"></i
+                              ></span>
+                              Орчуулга: Монгол хэлээр
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="col-5 text-center">
+                          <img
+                            src="dist/img/richard.png"
+                            alt="Richard Jewell"
+                            title="Richard Jewell"
+                            class="img-rectangle img-fluid rounded"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-footer">
+                      <div class="text-right">
+                        <a href="#" class="btn btn-sm bg-teal">
+                          <i class="fas fa-eye"> </i> Үзэх
+                        </a>
+                        <a href="#" class="btn btn-sm bg-primary">
+                          <i class="fas fa-pencil-alt"> </i> Өөрчлөх
+                        </a>
+                        <a href="#" class="btn btn-sm btn-danger">
+                          <i class="fas fa-trash"> </i> Устгах
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="col-12 col-sm-6 col-md-4 d-flex align-items-stretch"
+                >
+                  <div class="card bg-light">
+                    <div class="card-header text-muted border-bottom-0">
+                      Драма
+                    </div>
+                    <div class="card-body pt-0">
+                      <div class="row">
+                        <div class="col-7">
+                          <h2 class="lead"><b>Sergio</b></h2>
+                          <p class="text-muted text-sm">
+                            <b>Хураангуй: </b> Lorem ipsum dolor sit amet,
+                            consectetur adipiscing elit.
+                          </p>
+                          <ul class="ml-4 mb-0 fa-ul text-muted">
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-clock"></i
+                              ></span>
+                              Хугацаа: 110 минут
+                            </li>
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-closed-captioning"></i
+                              ></span>
+                              Орчуулга: Монгол хадмал
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="col-5 text-center">
+                          <img
+                            src="dist/img/sergio.png"
+                            alt="Sergio"
+                            title="Sergio"
+                            class="img-rectangle img-fluid rounded"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-footer">
+                      <div class="text-right">
+                        <a href="#" class="btn btn-sm bg-teal">
+                          <i class="fas fa-eye"> </i> Үзэх
+                        </a>
+                        <a href="#" class="btn btn-sm bg-primary">
+                          <i class="fas fa-pencil-alt"> </i> Өөрчлөх
+                        </a>
+                        <a href="#" class="btn btn-sm btn-danger">
+                          <i class="fas fa-trash"> </i> Устгах
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="col-12 col-sm-6 col-md-4 d-flex align-items-stretch"
+                >
+                  <div class="card bg-light">
+                    <div class="card-header text-muted border-bottom-0">
+                      Аймшиг
+                    </div>
+                    <div class="card-body pt-0">
+                      <div class="row">
+                        <div class="col-7">
+                          <h2 class="lead"><b>Shutter Island</b></h2>
+                          <p class="text-muted text-sm">
+                            <b>Хураангуй: </b> Lorem ipsum dolor sit amet,
+                            consectetur adipiscing elit.
+                          </p>
+                          <ul class="ml-4 mb-0 fa-ul text-muted">
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-clock"></i
+                              ></span>
+                              Хугацаа: 90 минут
+                            </li>
+                            <li class="small">
+                              <span class="fa-li"
+                                ><i class="fas fa-closed-captioning"></i
+                              ></span>
+                              Орчуулга: Монгол хэлээр
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="col-5 text-center">
+                          <img
+                            src="dist/img/shutter.jpg"
+                            alt="Shutter Island"
+                            title="Shutter Island"
+                            class="img-rectangle img-fluid rounded"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-footer">
+                      <div class="text-right">
+                        <a href="#" class="btn btn-sm bg-teal">
+                          <i class="fas fa-eye"> </i> Үзэх
+                        </a>
+                        <a href="#" class="btn btn-sm bg-primary">
+                          <i class="fas fa-pencil-alt"> </i> Өөрчлөх
+                        </a>
+                        <a href="#" class="btn btn-sm btn-danger">
+                          <i class="fas fa-trash"> </i> Устгах
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- /.card-body -->
+          </div>
+          <!-- /.card -->
+        </section>
+
+        <div class="modal fade" id="modal-default">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h4 class="modal-title">Өөрчлөх</h4>
+                <button
+                  type="button"
+                  class="close"
+                  data-dismiss="modal"
+                  aria-label="Close"
+                >
+                  <span aria-hidden="true">&times;</span>
+                </button>
+              </div>
+              <div class="modal-body">
+                <form role="form">
+                  <div class="card-body">
+                    <div class="form-group">
+                      <label for="exampleInputEmail1">Киноны нэр</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputEmail1"
+                        placeholder="Киноны нэр"
+                        required="true"
+                        name="title"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputPassword1">Найруулагч</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputPassword1"
+                        placeholder="Найруулагч"
+                        name="author"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputPassword1"
+                        >Нээлтээ хийсэн огноо</label
+                      >
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputPassword1"
+                        placeholder="Огноо"
+                        name="pubdate"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputPassword1"
+                        >Кино үргэлжлэх хугацаа</label
+                      >
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputPassword1"
+                        placeholder="Кино үргэлжлэх хугацаа"
+                        required="true"
+                        name="movietime"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputPassword1">IMDB үнэлгээ</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputPassword1"
+                        placeholder="IMDB үнэлгээ"
+                        name="imdb"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label>Хураангуй/label>
+                      <textarea class="form-control" rows="5" cols="100" placeholder="Enter ..."></textarea>
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputPassword1">VimeoLink</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputPassword1"
+                        placeholder="VimeoLink"
+                        required="true"
+                        name="vimeolink"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="sub" >
+                        <label class="form-check-label">Хэл</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="sub" checked>
+                        <label class="form-check-label">Хадмал</label>
+                      </div>
+                    </div>
+                    <div class="form-group">
+                      <label>Ангилал</label>
+                      <select class="form-control" required="true" name="category">
+                        <option>Аймшиг</option>
+                        <option>Инээдэм</option>
+                        <option>Драма</option>
+                        <option>Адал явдалт</option>
+                        <option>Зөгнөлт</option>
+                        <option>Баримтат</option>
+                        <option>Хүүхэлдэйн</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputFile">Зураг оруулах</label>
+                      <div class="input-group">
+                        <div class="custom-file">
+                          <input
+                            type="file"
+                            class="custom-file-input"
+                            id="exampleInputFile"
+                            required="true"
+                            name="image"
+                          />
+                          <label
+                            class="custom-file-label"
+                            for="exampleInputFile"
+                            >Файл сонгох</label
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- /.card-body -->
+
+                  <div class="card-footer">
+                    <button type="submit" class="btn btn-primary">
+                      Хадгалах
+                    </button>
+                  </div>
+                </form>
+              </div>
+              <div class="modal-footer justify-content-between">
+                <button
+                  type="button"
+                  class="btn btn-default"
+                  data-dismiss="modal"
+                >
+                  Хаах
+                </button>
+              </div>
+            </div>
+            <!-- /.modal-content -->
+          </div>
+          <!-- /.modal-dialog -->
+        </div>
+
+
+        <div class="modal fade" id="modal-default-delete">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h4 class="modal-title">Та устгахдаа итгэлтэй байна уу?</h4>
+                <button
+                  type="button"
+                  class="close"
+                  data-dismiss="modal"
+                  aria-label="Close"
+                >
+                  <span aria-hidden="true">&times;</span>
+                </button>
+              </div>
+              <div class="modal-footer justify-content-between">
+                <button type="button" class="btn btn-default" data-dismiss="modal">
+                  Хаах
+                </button>
+                <button type="button" class="btn btn-danger">
+                  Тийм
+                </button>
+              </div>
+            </div>
+            <!-- /.modal-content -->
+          </div>
+          <!-- /.modal-dialog -->
+        </div>
+
+        <div class="modal fade" id="modal-lg">
+          <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h4 class="modal-title">Кино нэмэх</h4>
+                <button
+                  type="button"
+                  class="close"
+                  data-dismiss="modal"
+                  aria-label="Close"
+                >
+                  <span aria-hidden="true">&times;</span>
+                </button>
+              </div>
+              <div class="modal-body">
+                <form role="form">
+                  <div class="card-body">
+                    <div class="form-group">
+                      <label for="exampleInputEmail1">Киноны нэр</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputEmail1"
+                        placeholder="Киноны нэр"
+                        required="true"
+                        name="title"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputPassword1">Найруулагч</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputPassword1"
+                        placeholder="Найруулагч"
+                        name="author"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputPassword1"
+                        >Нээлтээ хийсэн огноо</label
+                      >
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputPassword1"
+                        placeholder="Огноо"
+                        name="pubdate"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputPassword1"
+                        >Кино үргэлжлэх хугацаа</label
+                      >
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputPassword1"
+                        placeholder="Кино үргэлжлэх хугацаа"
+                        required="true"
+                        name="movietime"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputPassword1">IMDB үнэлгээ</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputPassword1"
+                        placeholder="IMDB үнэлгээ"
+                        name="imdb"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label>Хураангуй/label>
+                      <textarea class="form-control" rows="5" cols="100" placeholder="Enter ..."></textarea>
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputPassword1">VimeoLink</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="exampleInputPassword1"
+                        placeholder="VimeoLink"
+                        required="true"
+                        name="vimeolink"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="sub" >
+                        <label class="form-check-label">Хэл</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="sub" checked>
+                        <label class="form-check-label">Хадмал</label>
+                      </div>
+                    </div>
+                    <div class="form-group">
+                      <label>Ангилал</label>
+                      <select class="form-control" required="true" name="category">
+                        <option>Аймшиг</option>
+                        <option>Инээдэм</option>
+                        <option>Драма</option>
+                        <option>Адал явдалт</option>
+                        <option>Зөгнөлт</option>
+                        <option>Баримтат</option>
+                        <option>Хүүхэлдэйн</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="exampleInputFile">Зураг оруулах</label>
+                      <div class="input-group">
+                        <div class="custom-file">
+                          <input
+                            type="file"
+                            class="custom-file-input"
+                            id="exampleInputFile"
+                            required="true"
+                            name="image"
+                          />
+                          <label
+                            class="custom-file-label"
+                            for="exampleInputFile"
+                            >Файл сонгох</label
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- /.card-body -->
+
+                  <div class="card-footer">
+                    <button type="submit" class="btn btn-primary">
+                      Хадгалах
+                    </button>
+                  </div>
+                </form>
+              </div>
+              <div class="modal-footer justify-content-between">
+                <button
+                  type="button"
+                  class="btn btn-default"
+                  data-dismiss="modal"
+                >
+                  Хаах
+                </button>
+              </div>
+            </div>
+            <!-- /.modal-content -->
+          </div>
+          <!-- /.modal-dialog -->
+        </div>
+        <!-- /.content -->
+      </div>
+      <!-- /.content-wrapper -->
+
+      <!-- Control Sidebar -->
+      <aside class="control-sidebar control-sidebar-dark">
+        <!-- Control sidebar content goes here -->
+      </aside>
+      <!-- /.control-sidebar -->
+    </div>
+    <!-- ./wrapper -->
+
+    <!-- jQuery -->
+    <script src="plugins/jquery/jquery.min.js"></script>
+    <!-- Bootstrap 4 -->
+    <script src="plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- AdminLTE App -->
+    <script src="dist/js/adminlte.min.js"></script>
+    <!-- AdminLTE for demo purposes -->
+    <script src="dist/js/demo.js"></script>
+
+    <script type="text/javascript">
+      $(function () {
+        const Toast = Swal.mixin({
+          toast: true,
+          position: "top-end",
+          showConfirmButton: false,
+          timer: 3000,
+        });
+
+        $(".swalDefaultSuccess").click(function () {
+          Toast.fire({
+            icon: "success",
+            title: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".swalDefaultInfo").click(function () {
+          Toast.fire({
+            icon: "info",
+            title: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".swalDefaultError").click(function () {
+          Toast.fire({
+            icon: "error",
+            title: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".swalDefaultWarning").click(function () {
+          Toast.fire({
+            icon: "warning",
+            title: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".swalDefaultQuestion").click(function () {
+          Toast.fire({
+            icon: "question",
+            title: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+
+        $(".toastrDefaultSuccess").click(function () {
+          toastr.success(
+            "Lorem ipsum dolor sit amet, consetetur sadipscing elitr."
+          );
+        });
+        $(".toastrDefaultInfo").click(function () {
+          toastr.info(
+            "Lorem ipsum dolor sit amet, consetetur sadipscing elitr."
+          );
+        });
+        $(".toastrDefaultError").click(function () {
+          toastr.error(
+            "Lorem ipsum dolor sit amet, consetetur sadipscing elitr."
+          );
+        });
+        $(".toastrDefaultWarning").click(function () {
+          toastr.warning(
+            "Lorem ipsum dolor sit amet, consetetur sadipscing elitr."
+          );
+        });
+
+        $(".toastsDefaultDefault").click(function () {
+          $(document).Toasts("create", {
+            title: "Toast Title",
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".toastsDefaultTopLeft").click(function () {
+          $(document).Toasts("create", {
+            title: "Toast Title",
+            position: "topLeft",
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".toastsDefaultBottomRight").click(function () {
+          $(document).Toasts("create", {
+            title: "Toast Title",
+            position: "bottomRight",
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".toastsDefaultBottomLeft").click(function () {
+          $(document).Toasts("create", {
+            title: "Toast Title",
+            position: "bottomLeft",
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".toastsDefaultAutohide").click(function () {
+          $(document).Toasts("create", {
+            title: "Toast Title",
+            autohide: true,
+            delay: 750,
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".toastsDefaultNotFixed").click(function () {
+          $(document).Toasts("create", {
+            title: "Toast Title",
+            fixed: false,
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".toastsDefaultFull").click(function () {
+          $(document).Toasts("create", {
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+            title: "Toast Title",
+            subtitle: "Subtitle",
+            icon: "fas fa-envelope fa-lg",
+          });
+        });
+        $(".toastsDefaultFullImage").click(function () {
+          $(document).Toasts("create", {
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+            title: "Toast Title",
+            subtitle: "Subtitle",
+            image: "../../dist/img/user3-128x128.jpg",
+            imageAlt: "User Picture",
+          });
+        });
+        $(".toastsDefaultSuccess").click(function () {
+          $(document).Toasts("create", {
+            class: "bg-success",
+            title: "Toast Title",
+            subtitle: "Subtitle",
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".toastsDefaultInfo").click(function () {
+          $(document).Toasts("create", {
+            class: "bg-info",
+            title: "Toast Title",
+            subtitle: "Subtitle",
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".toastsDefaultWarning").click(function () {
+          $(document).Toasts("create", {
+            class: "bg-warning",
+            title: "Toast Title",
+            subtitle: "Subtitle",
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".toastsDefaultDanger").click(function () {
+          $(document).Toasts("create", {
+            class: "bg-danger",
+            title: "Toast Title",
+            subtitle: "Subtitle",
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+        $(".toastsDefaultMaroon").click(function () {
+          $(document).Toasts("create", {
+            class: "bg-maroon",
+            title: "Toast Title",
+            subtitle: "Subtitle",
+            body: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr.",
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
